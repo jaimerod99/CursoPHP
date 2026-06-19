@@ -1,0 +1,17 @@
+.boton {
+   padding: 15px 25px;
+   cursor: pointer;
+   border: none;
+   font-size: 16pt;
+   font-weight: bold;
+   background-color: gray;
+   color: white;
+   text-decoration: none;
+   outline: none;
+   display: inline-block;
+   width: 80%;
+   margin-right: 0.625%;
+   line-height: 2;
+}
+table {margin: 40px; width: 400px; text-align: center;    border-collapse: collapse;}
+td {padding: 8px; background: #e8edff;    }

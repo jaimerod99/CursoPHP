@@ -1,0 +1,18 @@
+<?php 
+ini_set('display_errors',1);
+error_reporting(E_ALL);
+session_start();
+ if(!isset($_SESSION['visitantes'])){
+    $arrayVisitantes=[];
+    $_SESSION['visitantes']=$arrayVisitantes;
+    }
+if($_SERVER["REQUEST_METHOD"]==="POST"){
+    $arrayVisitantes=$_SESSION['visitantes'];
+    array_push($arrayVisitantes,$_POST['nombre']);
+    $_SESSION['visitantes']=$arrayVisitantes;
+    header('Location:index.php');
+    exit();
+}else{
+     header('Location:index.php'); 
+}
+?>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con input color</title>
+    <style>
+        
+        main{
+            max-width: 50vw;
+            margin: 0 auto;
+            margin-top: 70px;
+            padding: 50px;
+            background: linear-gradient(to bottom,#e66465,#9198e5);
+            opacity: 0.9;
+            box-shadow: 0px 10px 10px 0px black;
+            outline: 5px solid blue;
+            outline-offset: 20px;
+        }
+        
+        .d-flex{
+            display: flex;
+            justify-content: around;
+        }
+        button{
+            padding: 20px 10px;
+            margin-right: 10px;
+            border-radius: 5px;
+            color: rgb(0, 42, 182);
+            font-weight: 700;
+            cursor: pointer;
+            background: linear-gradient(45deg,green,yellow);
+        }
+        button:hover{
+            color: #48e;
+            background-color: #f82;
+            border: 2px solid #f12;
+            color: black;
+        }
+        input{
+            /* border-top: solid 2px blue; */
+            border: none;
+            border-top: 2px solid blue;
+        }
+        input:focus {
+        background-color: #f8f9fa;
+        border: 2px solid #28a745;
+    }
+
+        input:focus {
+        transform: scale(1.02);
+        transition: all 0.3s ease;
+}
+    </style>
+</head>
+
+<body>
+    <main>
+        <!-- <p style="color:blue">aaa</p> -->
+    <form action="procesarDatos.php" method="POST">
+        <p>Indique el texto, tamaño, color y tipo de letra a mostrar:</p>
+        <p><label>Texto: <input type="text" name="nombre"></label></p>
+        <p><label>Tamaño: <input type="text" name="tamano"></label></p>
+        <p><label>Color: <input type="color" name="color"></label></p>
+       
+        <div class="d-flex">
+            <p>Tipo de letra</p>
+            <p><label for=""><input type="radio" name="tipoLetra" id="" value="SansSerif">Sans-Serif</label></p>
+            <p><label for=""><input type="radio" name="tipoLetra" id="" value="Serif">Serif</label></p>
+            <p><label for=""><input type="radio" name="tipoLetra" id="" value="Monospace">Monospace</label></p>
+            <p><label for=""><input type="radio" name="tipoLetra" id="" value="Cursive">Cursive</label></p>
+        </div>
+        <div class="d-flex">
+            <button type="submit">Enviar</button>
+            <button type="reset">Cancelar</button>
+        </div>
+    </form>
+    </main>
+</body>
+</html>

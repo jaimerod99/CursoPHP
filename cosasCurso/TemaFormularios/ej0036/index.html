@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario con checkbox y radio</title>
+    <style>
+        form{
+            max-width: 50%;
+            margin: 0 auto;
+        }
+    </style>
+  </head>
+  <body>
+    <form action="registro.php" method="POST">
+
+      <p><label for="Nombre">Nombre <input type="text" name="Nombre" /></label></p>
+      <p><label for="Email">Email <input type="Email" name="Email" /></label></p>
+      <p><label for="Telefono">Telefono<input type="text" name="Telefono" /></label></p>
+      <fieldset>
+        <legend>Lenguajes que conoces</legend>
+        <p><label>Javascript<input type="checkbox" name="lenguajes[]" value="Javascript"></label></p>
+        <p><label>PHP<input type="checkbox" name="lenguajes[]" value="PHP"></label></p>
+        <p><label>NodeJS<input type="checkbox" name="lenguajes[]" value="NodeJS"></label></p>
+        <p><label>Python<input type="checkbox" name="lenguajes[]" value="Python"></label></p>
+      </fieldset>
+      <fieldset>
+        <legend>Tu nivel de Ingles</legend>
+        <div><label for="bajo" >Bajo</label><input type="radio" name="nivelIngles" id="" checked value="bajo"></div>
+        <div><label for="medio">Medio</label><input type="radio" name="nivelIngles" id="" value="medio"></div>
+        <div><label for="alto">Alto</label><input type="radio" name="nivelIngles" id="" value="alto"></div>
+      </fieldset>
+      <button type="submit">Enviar </button>
+      <button type="reset">Resetear</button>
+    </form>
+  </body>
+</html>

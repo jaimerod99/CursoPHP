@@ -1,0 +1,119 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 13 nov. 2025, 17:47:16
+    Author     : jaime.rodcas.3
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    margin: 40px;
+    color: #333;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #3498db;
+    color: white;
+}
+
+tr:hover {
+    background-color: #ecf0f1;
+}
+
+.btn, .btn-small {
+    background: #3498db;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 0;
+}
+
+.btn-small {
+    font-size: 0.9em;
+    padding: 4px 8px;
+}
+
+.btn:hover, .btn-small:hover {
+    background: #2980b9;
+}
+
+.danger {
+    background: #e74c3c !important;
+}
+
+.danger:hover {
+    background: #c0392b !important;
+}
+
+.formulario {
+    max-width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.formulario input[type=text],
+.formulario input[type=date],
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.formulario button {
+    margin-top: 10px;
+}
+
+.errores {
+    color: #c0392b;
+    list-style-type: disc;
+    margin-bottom: 15px;
+}
+
+.filtro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.filtro label {
+    flex: 1;
+    min-width: 200px;
+}
